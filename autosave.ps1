@@ -19,8 +19,17 @@ if ($status) {
     }
 }
 
-$pushOutput = git push origin main 2>&1
-if ($LASTEXITCODE -ne 0) {
+try {
+    $previousErrorPreference = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    $pushOutput = git push origin main 2>&1
+    $pushExitCode = $LASTEXITCODE
+}
+finally {
+    $ErrorActionPreference = $previousErrorPreference
+}
+
+if ($pushExitCode -ne 0) {
     $timestamp = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
     $message = "$timestamp - GitHub push failed; local changes remain saved. $($pushOutput -join ' ')"
     Add-Content -LiteralPath 'E:\python\autosave.log' -Value $message
