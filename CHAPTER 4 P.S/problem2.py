@@ -1,0 +1,16 @@
+marks = []
+m1 = float(input("Enter the marks : "))
+marks.append(m1)
+ai = float(input("Enter the marks : "))
+marks.append(ai)
+ds = float(input("Enter the marks : "))
+marks.append(ds)
+ml = float(input("Enter the marks : "))
+marks.append(ml)
+ips = float(input("Enter the marks : "))
+marks.append(ips)
+cse = float(input("Enter the marks : "))
+marks.append(cse)
+
+marks.sort()
+print(marks)
