@@ -2,10 +2,28 @@ $ErrorActionPreference = "Stop"
 
 Set-Location -LiteralPath 'E:\python'
 
-if (-not (git status --porcelain)) {
-    exit 0
+$status = git status --porcelain
+if ($LASTEXITCODE -ne 0) {
+    throw "Unable to inspect the local repository."
 }
 
-git add --all
-git commit --message "Autosave: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
-git push origin main
+if ($status) {
+    git add --all
+    if ($LASTEXITCODE -ne 0) {
+        throw "Unable to stage autosave changes."
+    }
+
+    git commit --message "Autosave: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
+    if ($LASTEXITCODE -ne 0) {
+        throw "Unable to create a local autosave commit."
+    }
+}
+
+$pushOutput = git push origin main 2>&1
+if ($LASTEXITCODE -ne 0) {
+    $timestamp = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
+    $message = "$timestamp - GitHub push failed; local changes remain saved. $($pushOutput -join ' ')"
+    Add-Content -LiteralPath 'E:\python\autosave.log' -Value $message
+    Write-Warning "GitHub is unavailable. Local changes were committed and will be pushed on the next scheduled run."
+    exit 0
+}
