@@ -1,5 +1,6 @@
 def great():
-    print("Good day")
+       print("Good day")
 
 n = input("Enter your name : ")
-print(f"{n} , { great() }")
+great()
+print(n)
