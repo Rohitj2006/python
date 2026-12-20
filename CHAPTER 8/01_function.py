@@ -14,3 +14,8 @@ def avg():
 
      avg = (a+b+c)/3
      print(avg)
+avg()
+avg()
+avg()
+avg()
+avg()
