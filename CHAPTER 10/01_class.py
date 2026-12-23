@@ -4,5 +4,5 @@ class Employee:
     languages = "Java & python"
     salary = "1200000"
 
-raja = Employee()
-print(harry.)
+harry = Employee()
+print(harry.name , harry.languages )
