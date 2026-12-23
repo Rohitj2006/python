@@ -12,5 +12,7 @@ class Employee:
 
     def getInfo(self):
        print(f"The language is {self.language} . The salary is {self.salary}")
+
+       
 harry = Employee( "Rohit" , 3000000 , "java")
 print(harry.name , harry.language , harry.salary)
