@@ -1,6 +1,6 @@
 class Train:
     def book(self ,trainNo , From , to):
-        print
+        print(f"TICKET IS BOOKED IN TRAIN NO: {trainNo} from {F}")
     def getStatus(self , trainNo):
         pass
     def getFare(self ,trainNo , From , to):
