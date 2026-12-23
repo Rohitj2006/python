@@ -6,9 +6,11 @@ class Employee:
 
     def __init__(self , name , salary , language): #dunder method is called automatically 
         self.name = name
-        self.
+        self.salary = salary
+        self.language = language
         print("I am creating an object")
 
     def getInfo(self):
        print(f"The language is {self.language} . The salary is {self.salary}")
 harry = Employee( "Rohit" , 3000000 , "java")
+print
