@@ -5,7 +5,7 @@ class Employee:
     salary = "1200000"
 
     def getInfo(self):
-       print(f"The language is {languages} . The salary is {salary}")
+       print(f"The language is {self.languages} . The salary is {self.salary}")
 harry = Employee()
 harry.languages = "java" # this is an instance attribute
 harry.getInfo()
