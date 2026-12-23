@@ -1,8 +1,10 @@
 class calculator:
     def __init__(self , n ):
         self.n = n
-    
-    def 
+    @staticmethod
+    def GREET():
+        ("Hello")
+        
     def square(self):
         print(f"The squere is {self.n*self.n}")
     def cube(self):
