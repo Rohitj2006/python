@@ -1,0 +1,11 @@
+class Employee:
+    
+    companey_name = "Google"
+    languages = "python" # this is an class attributes
+    salary = "1200000"
+    
+    def getInfo():
+       print(f"The language is {self.languages} . The salary is {self.salary}")
+harry = Employee()
+harry.languages = "java" # this is an instance attribute
+harry.getInfo()
