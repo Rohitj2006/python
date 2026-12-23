@@ -4,10 +4,10 @@ class Train:
         self.trainNo = trainNo
     def book(self , From , to):
         print(f"TICKET IS BOOKED IN TRAIN NO: {self.trainNo} from {From} to {to}")
-    def getStatus(self , trainNo):
-        print(f"This Train , Train no {trainNo} is running on time")
-    def getFare(self ,trainNo , From , to):
-         print(f"TICKET IS BOOKED IN TRAIN NO: {trainNo} from {From} to {to} is {randint(222, 55555)}")
+    def getStatus(self ):
+        print(f"This Train , Train no {self.trainNo} is running on time")
+    def getFare(self  , From , to):
+         print(f"TICKET IS BOOKED IN TRAIN NO: {trself.trainNo} from {From} to {to} is {randint(222, 55555)}")
 
 t = Train(12399)
 t.book("Dehli","Bangluru")
