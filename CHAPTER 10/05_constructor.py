@@ -4,6 +4,9 @@ class Employee:
     languages = "python" # this is an class attributes
     salary = "1200000"
 
+    def __init__(self):
+        print("I am creating an object")
+
     def getInfo(self):
        print(f"The language is {self.languages} . The salary is {self.salary}")
 harry = Employee()
