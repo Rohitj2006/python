@@ -6,4 +6,4 @@ class programmer:
         self.salary = salary
         self.id = id
         self.date = date
-programmer = ("")
+programmer = ("harry")
