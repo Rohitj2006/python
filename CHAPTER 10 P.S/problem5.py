@@ -3,7 +3,7 @@ class Train:
     def __init__(self , trainNo):
         self.trainNo = trainNo
     def book(self , From , to):
-        print(f"TICKET IS BOOKED IN TRAIN NO: {trainNo} from {From} to {to}")
+        print(f"TICKET IS BOOKED IN TRAIN NO: {self.trainNo} from {From} to {to}")
     def getStatus(self , trainNo):
         print(f"This Train , Train no {trainNo} is running on time")
     def getFare(self ,trainNo , From , to):
