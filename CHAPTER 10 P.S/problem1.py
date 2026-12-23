@@ -6,5 +6,5 @@ class programmer:
         self.salary = salary
         self.id = id
         self.date = date
-p = programmer("harry" , 1200000 , 251189 , 24-12-2026)
-print(p.name,p.salary,p.id,p.date)
+p = programmer("harry" , 1200000 , 251189 , "24-dec-2026")
+print(p.name,p.salary,p.id,p.date , p.Company)
