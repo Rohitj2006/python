@@ -6,4 +6,5 @@ class programmer:
         self.salary = salary
         self.id = id
         self.date = date
-programmer = ("harry")
+p = programmer("harry" , 1200000 , 251189)
+print(p.name,p)
