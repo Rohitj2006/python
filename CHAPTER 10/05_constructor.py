@@ -1,12 +1,14 @@
 class Employee:
     
     companey_name = "Google"
-    languages = "python" # this is an class attributes
+    language = "python" # this is an class attributes
     salary = "1200000"
 
-    def __init__(self , name , sala): #dunder method is called automatically 
+    def __init__(self , name , salary , language): #dunder method is called automatically 
+        self.name = name
+        self.
         print("I am creating an object")
 
     def getInfo(self):
-       print(f"The language is {self.languages} . The salary is {self.salary}")
+       print(f"The language is {self.language} . The salary is {self.salary}")
 harry = Employee( "Rohit" , 3000000 , "java")
