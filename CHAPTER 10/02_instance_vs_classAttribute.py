@@ -5,6 +5,6 @@ class Employee:
     salary = "1200000"
 
 harry = Employee()
-harry.l
+harry.languages = "java" # this is an instance attribute
 print(harry.salary , harry.languages )
 
