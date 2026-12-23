@@ -10,6 +10,6 @@ class Train:
          print(f"TICKET IS BOOKED IN TRAIN NO: {trainNo} from {From} to {to} is {randint(222, 55555)}")
 
 t = Train(1233)
-t.book()
+t.book("dehli","bangluru")
 t.getStatus()
-t.getFare("Damoh" , "rajasthan")
+t.getFare("Delhi","Bangluru")
