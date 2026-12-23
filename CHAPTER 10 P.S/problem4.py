@@ -3,7 +3,7 @@ class calculator:
         self.n = n
     @staticmethod
     def GREET():
-        ("Hello")
+       print("Hello there !")
         
     def square(self):
         print(f"The squere is {self.n*self.n}")
