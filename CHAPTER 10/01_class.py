@@ -1,2 +1,5 @@
 class Employee:
-    name = "Harry"
+    name = "Rohit"
+    companey_name = "Google"
+    languages = "Java & python"
+    salary
