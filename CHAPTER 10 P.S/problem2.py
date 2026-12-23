@@ -9,6 +9,6 @@ class calculator:
     def squere_root(self):
         print(f"The squere root is {self.n**1/2}")
 a = calculator(4)
-a.squere
-a.cube
-a.squere_root
+print(a.squere)
+print(a.cube)
+a.(squere_root)
