@@ -1,7 +1,7 @@
 class Employee:
     
     companey_name = "Google"
-    languages = "Java & python"
+    languages = "Java & python" # this is an 
     salary = "1200000"
 
 harry = Employee()
@@ -11,5 +11,5 @@ zoro = Employee()
 zoro.name = "Ronoroa zoro"
 print( zoro.name ,zoro.salary , zoro.languages )
 
-here name is object attribute and salary and language are class 
-attributes as they directly belong to the cls
+# Here name is object attribute and salary and language are class 
+# attributes as they directly belong to the class
