@@ -3,9 +3,9 @@ class Employee:
     companey_name = "Google"
     languages = "python" # this is an class attributes
     salary = "1200000"
-    
+    @staticmethod
     def getInfo():
-       print(f"The language is {self.languages} . The salary is {self.salary}")
+       print("GOOD MORNING")
 harry = Employee()
 harry.languages = "java" # this is an instance attribute
 harry.getInfo()
