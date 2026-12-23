@@ -6,3 +6,7 @@ class Employee:
 
 harry = Employee()
 print(harry.salary , harry.languages )
+
+zoro = Employee()
+zoro.name = "Ronoroa zoro"
+print( zoro.name ,.salary , harry.languages )
