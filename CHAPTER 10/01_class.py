@@ -9,4 +9,6 @@ print(harry.salary , harry.languages )
 
 zoro = Employee()
 zoro.name = "Ronoroa zoro"
-print( zoro.name ,.salary , harry.languages )
+print( zoro.name ,zoro.salary , zoro.languages )
+
+here name is object att
