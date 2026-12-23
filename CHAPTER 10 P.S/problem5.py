@@ -1,6 +1,7 @@
 from random import randint
 class Train:
-    def
+    def __init__(self , trainno):
+        self.trainNo = trainno
     def book(self ,trainNo , From , to):
         print(f"TICKET IS BOOKED IN TRAIN NO: {trainNo} from {From} to {to}")
     def getStatus(self , trainNo):
