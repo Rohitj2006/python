@@ -1,7 +1,7 @@
 class Train:
     def book(self):
         pass
-    def getStatus(self):
+    def getStatus(self , trainNo):
         pass
-    def getFare(self):
+    def getFare(self ,trainNo , From , to):
         pass
