@@ -2,7 +2,7 @@ class calculator:
     def __init__(self , n ):
         self.n = n
 
-    def squere(self):
+    def square(self):
         print(f"The squere is {self.n*self.n}")
     def cube(self):
         print(f"The cube is {self.n**3}")
@@ -11,4 +11,4 @@ class calculator:
 a = calculator(4)
 print(a.squere)
 print(a.cube)
-a.(squere_root)
+print(a.squere_root)
