@@ -11,4 +11,5 @@ zoro = Employee()
 zoro.name = "Ronoroa zoro"
 print( zoro.name ,zoro.salary , zoro.languages )
 
-here name is object att
+here name is object attribute and salary and language are class 
+attributes as they directly belong to the cls
